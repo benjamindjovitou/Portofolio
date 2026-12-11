@@ -244,7 +244,7 @@ export const faqs: { icon: LucideIcon; question: string; answer: string }[] = [
     icon: Clock,
     question: "Combien de temps faut-il pour créer un site ?",
     answer:
-      "Comptez en moyenne 1 à 2 semaines pour une landing page, 2 à 4 semaines pour un site vitrine et 4 à 8 semaines pour une boutique ou une application. Vous suivez chaque étape en temps réel depuis votre espace client.",
+      "Comptez en moyenne 1 à 2 semaines pour une landing page, 2 à 4 semaines pour un site vitrine et 4 à 8 semaines pour une boutique ou une application. Je vous tiens informé à chaque étape.",
   },
   {
     icon: LayoutDashboard,
@@ -262,6 +262,6 @@ export const faqs: { icon: LucideIcon; question: string; answer: string }[] = [
     icon: CircleQuestionMark,
     question: "Comment se passe le paiement ?",
     answer:
-      "Le projet démarre après signature du contrat en ligne et versement d'un acompte. Le solde est réglé à la livraison. Les paiements sont possibles par Mobile Money, virement ou carte.",
+      "Le projet démarre après signature du contrat et versement d'un acompte. Le solde est réglé à la livraison. Les paiements sont possibles par Mobile Money, virement ou carte.",
   },
 ];

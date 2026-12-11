@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const values = [
-  { icon: Eye, title: "Transparence", text: "Vous voyez l'avancement de votre projet en temps réel, à chaque étape." },
+  { icon: Eye, title: "Transparence", text: "Vous êtes informé de l'avancement de votre projet, à chaque étape." },
   { icon: Sparkles, title: "Qualité", text: "Un design soigné, un code propre et un site rapide sur tous les écrans." },
   { icon: Zap, title: "Réactivité", text: "Une réponse personnelle en moins de 24 heures, corrections incluses." },
   { icon: HeartHandshake, title: "Accompagnement", text: "Formation, conseils et maintenance : je reste à vos côtés après la livraison." },
@@ -20,9 +20,9 @@ const values = [
 
 const process = [
   { icon: PhoneCall, title: "Premier échange", text: "On discute de votre activité, de vos objectifs et de votre budget. Gratuit et sans engagement." },
-  { icon: FileCheck, title: "Devis & contrat", text: "Vous recevez un devis clair, puis vous signez le contrat en ligne depuis votre espace client." },
+  { icon: FileCheck, title: "Devis & contrat", text: "Vous recevez un devis clair, puis nous signons un contrat avant de démarrer." },
   { icon: Palette, title: "Maquette", text: "Je conçois le design de votre site. Vous le validez ou demandez des ajustements." },
-  { icon: MessagesSquare, title: "Développement", text: "Je développe votre site. Vous suivez la preview en ligne et commentez en direct." },
+  { icon: MessagesSquare, title: "Développement", text: "Je développe votre site. Vous le voyez évoluer en ligne et donnez votre avis à chaque étape." },
   { icon: Rocket, title: "Mise en ligne", text: "Lancement, formation à l'administration et suivi après livraison." },
 ];
 

@@ -11,10 +11,10 @@ export function Solution() {
       <Reveal className="mb-20 px-6 text-center">
         <DotBadge className="mb-6">La solution</DotBadge>
         <h2 className="font-heading text-[32px] font-extrabold leading-tight text-ink-deep md:text-[42px] lg:text-[48px]">
-          Découvrez votre <span className="text-primary">espace client dédié</span>
+          Un suivi de projet <span className="text-primary">clair et transparent</span>
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-[17px] leading-relaxed text-body-alt">
-          Un portail d&apos;exception pensé pour votre sérénité : transparent, fluide et sans compromis.
+          Vous savez à tout moment où en est votre projet : des étapes claires, des échanges directs et vos validations à chaque étape.
         </p>
       </Reveal>
 
@@ -22,22 +22,22 @@ export function Solution() {
         <div className="grid w-full auto-rows-[27rem] grid-cols-1 gap-10 md:auto-rows-[460px] md:grid-cols-2">
           <BentoCard
             icon={<LayoutDashboard size={20} />}
-            title="Espace client dédié"
-            text="Suivez votre projet en temps réel depuis votre espace d'accompagnement privilégié."
+            title="Suivi à chaque étape"
+            text="Vous êtes informé de l'avancement de votre projet, de la maquette à la mise en ligne."
           >
             <ActivityFeed />
           </BentoCard>
           <BentoCard
             icon={<MonitorSmartphone size={20} />}
-            title="Preview en temps réel"
-            text="Visualisez l'évolution de votre plateforme à chaque étape stratégique."
+            title="Aperçu avant le lancement"
+            text="Vous voyez votre site évoluer en ligne et le validez avant sa publication."
           >
             <PreviewHub />
           </BentoCard>
           <BentoCard
             icon={<FilePenLine size={20} />}
-            title="Contrat en ligne"
-            text="Signature électronique sécurisée pour lancer votre projet sans délai."
+            title="Devis & contrat clairs"
+            text="Tout est écrit avant de démarrer : vous savez exactement ce qui est prévu, pour quel prix et quel délai."
           >
             <div className="absolute inset-x-0 top-[42%] flex -translate-y-1/2 items-center justify-center px-12">
               <ContractStepper />
@@ -45,8 +45,8 @@ export function Solution() {
           </BentoCard>
           <BentoCard
             icon={<MessageCircle size={20} />}
-            title="Feedback instantané"
-            text="Un canal de communication direct pour des ajustements précis et une réactivité maximale."
+            title="Échanges directs"
+            text="Un contact direct sur WhatsApp pour des ajustements rapides et précis."
           >
             <ChatPreview />
           </BentoCard>

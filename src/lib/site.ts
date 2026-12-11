@@ -37,7 +37,7 @@ export const site = {
 
   title: "Solutions web d'exception + un suivi de projet incomparable",
   description:
-    "Je crée votre site ou application de A à Z et vous donne accès à votre propre espace client — suivi en temps réel, contrat en ligne, corrections en un clic.",
+    "Je crée votre site ou application de A à Z, avec un suivi clair à chaque étape : devis transparent, échanges directs sur WhatsApp et corrections rapides.",
   mission: "Transformer vos idées en solutions digitales (sites, applications) qui convertissent.",
 
   email: EMAIL,
@@ -56,9 +56,9 @@ export const site = {
 
   // Texte de la page « À propos » — À REMPLACER par ton histoire
   about: [
-    "Je suis développeur web et designer, passionné par la création de sites qui ne sont pas seulement beaux, mais qui apportent de vrais résultats à ceux qui les utilisent.",
-    "Après avoir accompagné des entrepreneurs, des associations et des PME, j'ai constaté la même frustration partout : des projets sans suivi, des échanges qui se perdent et aucun cadre clair. J'ai donc construit ma façon de travailler autour de la transparence.",
-    "Chaque client dispose de son propre espace pour suivre l'avancement, valider les étapes, signer son contrat en ligne et demander des corrections en un clic.",
+    "Je suis Benjamin DJOVITOU, créateur de sites internet basé à Parakou, au Bénin. Je conçois des sites qui ne sont pas seulement beaux, mais qui apportent de vrais résultats à ceux qui les utilisent.",
+    "Sites vitrines, boutiques en ligne, applications web ou pages de lancement : j'aide les entrepreneurs, les associations et les PME à se faire une place en ligne, de l'idée jusqu'à la mise en ligne.",
+    "Ma façon de travailler repose sur la transparence : un devis clair, un contrat écrit, des échanges directs et votre validation à chaque étape. Et après la livraison, je reste disponible pour vous accompagner.",
   ],
 
   copyrightYear: 2026,
