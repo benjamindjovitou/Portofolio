@@ -10,7 +10,7 @@ export default function LegalNoticePage() {
       <div>
         <h2>Éditeur du site</h2>
         <p>
-          Le site <strong>{brandName}</strong> est édité par <strong>{site.fullName}</strong>, entrepreneur individuel basé à {site.location}.
+          Le site <strong>{brandName}</strong> est édité par <strong>{site.legalName}</strong>, entrepreneur individuel basé à {site.location}.
           <br />
           E-mail : {site.email} — Téléphone : {site.phone}
           {/* À COMPLÉTER : numéro d'immatriculation (RCCM / IFU) si applicable */}
@@ -26,7 +26,7 @@ export default function LegalNoticePage() {
       <div>
         <h2>Propriété intellectuelle</h2>
         <p>
-          L&apos;ensemble des contenus (textes, visuels, logo, code) est la propriété exclusive de {site.fullName}, sauf mention contraire.
+          L&apos;ensemble des contenus (textes, visuels, logo, code) est la propriété exclusive de {site.legalName}, sauf mention contraire.
           Toute reproduction, même partielle, est interdite sans autorisation écrite préalable.
         </p>
       </div>

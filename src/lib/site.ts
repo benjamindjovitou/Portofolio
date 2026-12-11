@@ -7,16 +7,18 @@
  *  page À propos, mentions légales…).
  * ================================================================
  */
-const PRENOM = "Prénom";
-const NOM = "NOM";
-const EMAIL = "votre-email@exemple.com";
-const TELEPHONE = "+229 00 00 00 00 00"; // tel qu'affiché sur le site
-const WHATSAPP = "2290000000000"; // même numéro, format international sans « + » ni espaces
-const VILLE = "Cotonou, Bénin";
+const PRENOM = "Benjamin";
+const NOM = "DJOVITOU";
+// Nom complet officiel, utilisé dans les mentions légales
+const NOM_LEGAL = "Mahudjro A. Benjamin DJOVITOU";
+const EMAIL = "benjamindjovitou@gmail.com";
+const TELEPHONE = "+229 01 51 60 74 92"; // tel qu'affiché sur le site
+const WHATSAPP = "2290151607492"; // même numéro, format international sans « + » ni espaces
+const VILLE = "Parakou, Bénin";
 // Ta photo : PNG détouré (fond transparent), cadré en buste, ~1200 × 1300 px, à mettre dans public/images/
-const PHOTO = "/images/portrait-placeholder.svg";
+const PHOTO = "/images/benjamin.png";
 const RESEAUX = {
-  facebook: "https://www.facebook.com/",
+  facebook: "https://www.facebook.com/share/19qTk84dj7/",
   instagram: "https://www.instagram.com/",
   linkedin: "https://www.linkedin.com/",
 };
@@ -26,6 +28,7 @@ export const site = {
   // Logo texte : « Prénom » en vert foncé + « dev » en vert citron (modifiable)
   brand: { start: PRENOM, end: "dev" },
   fullName: `${PRENOM} ${NOM}`,
+  legalName: NOM_LEGAL,
   firstName: PRENOM,
   role: "Créateur de sites internet",
   location: VILLE,
