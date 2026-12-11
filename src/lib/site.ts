@@ -17,10 +17,11 @@ const WHATSAPP = "2290151607492"; // même numéro, format international sans «
 const VILLE = "Parakou, Bénin";
 // Ta photo : PNG détouré (fond transparent), cadré en buste, ~1200 × 1300 px, à mettre dans public/images/
 const PHOTO = "/images/benjamin.png";
+// Laisser un lien vide ("") pour masquer le bouton du réseau correspondant
 const RESEAUX = {
   facebook: "https://www.facebook.com/share/19qTk84dj7/",
-  instagram: "https://www.instagram.com/",
-  linkedin: "https://www.linkedin.com/",
+  instagram: "",
+  linkedin: "",
 };
 /* ================================================================ */
 
